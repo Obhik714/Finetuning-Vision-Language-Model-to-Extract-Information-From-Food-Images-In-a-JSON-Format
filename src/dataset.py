@@ -17,9 +17,9 @@ train_dataset=dataset_shuffled[:train_split]
 
 test_dataset=dataset_shuffled[train_split:]
 
-train_path='data/processed/train_dataset'
+train_path='data/processed/train_dataset.pkl'
 
-test_path='data/processed/test_dataset'
+test_path='data/processed/test_dataset.pkl'
 
 with open(train_path,'wb') as f:
     pickle.dump(train_dataset,f)

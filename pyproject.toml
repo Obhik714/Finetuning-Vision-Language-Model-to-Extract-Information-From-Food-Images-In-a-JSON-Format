@@ -1,11 +1,22 @@
 [project]
-name = "datalumina-project-template"
+name = "food-image-detail-extraction"
 version = "0.1.0"
-description = "Add your description here"
+description = "using a pretrained vision language model and fine-tuning it on specialized data to extract details in a specified format"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "python-dotenv>=1.1.1",
+    "torch",
+    "numpy",
+    "matplotlib",
+    "math",
+    "pandas",
+    "datasets",
+    "transformers",
+    "datetime",
+    "trl",
+    "num2words",
+    "pickle"
 ]
 
 [dependency-groups]

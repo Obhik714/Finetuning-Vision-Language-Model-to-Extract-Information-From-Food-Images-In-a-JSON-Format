@@ -81,6 +81,7 @@ trainer = SFTTrainer(
 trainer.train()
 
 trainer.save_model('models/finetuned_model')
+processor.save_pretrained('models/finetuned_model')
 
 log_history=trainer.state.log_history
 
